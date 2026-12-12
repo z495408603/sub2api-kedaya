@@ -69,7 +69,7 @@ jobs:
           # 注意：通过 build-args 强行把上游的变量覆盖为你想要的版本
           build-args: |
             VERSION=${{ steps.version.outputs.version }}
-            GOLANG_IMAGE=golang:1.26.11-alpine
+           
             GOPROXY=https://goproxy.cn,direct
           tags: |
             ghcr.io/z495408603/sub2api-kedaya:${{ steps.version.outputs.version }}
