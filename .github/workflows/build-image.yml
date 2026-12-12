@@ -66,8 +66,7 @@ jobs:
           # 注意：通过 build-args 强行把上游的变量覆盖为你想要的版本
           build-args: |
             VERSION=${{ steps.version.outputs.version }}
-           
-          GOPROXY=https://goproxy.cn,direct
+            GOPROXY=https://goproxy.cn,direct
           tags: |
             ghcr.io/z495408603/sub2api-kedaya:${{ steps.version.outputs.version }}
             ghcr.io/z495408603/sub2api-kedaya:latest
